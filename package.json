@@ -85,7 +85,7 @@
     "@vscode/test-electron": "^4.0.0",
     "eslint": "^10.17.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
     "@vscode/codicons": "^0.0.45"
